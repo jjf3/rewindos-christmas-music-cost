@@ -1,0 +1,85 @@
+
+==========================================================================================
+Run timestamp: 2025-12-22T21:59:11
+Python exe: C:\Users\jjf3\AppData\Local\Programs\Python\Python313\python.exe
+Python version: 3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]
+CWD: C:\Users\jjf3\Projects\rewindos-christmas-music-cost\src
+BASE_DIR: C:\Users\jjf3\Projects\rewindos-christmas-music-cost
+INPUT_EXCEL: C:\Users\jjf3\Projects\rewindos-christmas-music-cost\data\rewindOS_christmas_sitcom_music.xlsx
+==========================================================================================
+Looking for Excel file at: C:\Users\jjf3\Projects\rewindos-christmas-music-cost\data\rewindOS_christmas_sitcom_music.xlsx
+ERROR: Script failed.
+Missing optional dependency 'openpyxl'.  Use pip or conda to install openpyxl.
+
+TRACEBACK:
+Traceback (most recent call last):
+  File "C:\Users\jjf3\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\compat\_optional.py", line 135, in import_optional_dependency
+    module = importlib.import_module(name)
+  File "C:\Users\jjf3\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1324, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'openpyxl'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jjf3\Projects\rewindos-christmas-music-cost\src\plot_christmas_music_cost.py", line 244, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\jjf3\Projects\rewindos-christmas-music-cost\src\plot_christmas_music_cost.py", line 116, in main
+    xls = pd.ExcelFile(INPUT_EXCEL)
+  File "C:\Users\jjf3\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_base.py", line 1567, in __init__
+    self._reader = self._engines[engine](
+                   ~~~~~~~~~~~~~~~~~~~~~^
+        self._io,
+        ^^^^^^^^^
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        engine_kwargs=engine_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\jjf3\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_openpyxl.py", line 552, in __init__
+    import_optional_dependency("openpyxl")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\jjf3\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\compat\_optional.py", line 138, in import_optional_dependency
+    raise ImportError(msg)
+ImportError: Missing optional dependency 'openpyxl'.  Use pip or conda to install openpyxl.
+
+
+==========================================================================================
+Run timestamp: 2025-12-22T22:01:25
+Python exe: C:\Users\jjf3\AppData\Local\Programs\Python\Python313\python.exe
+Python version: 3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]
+CWD: C:\Users\jjf3\Projects\rewindos-christmas-music-cost\src
+BASE_DIR: C:\Users\jjf3\Projects\rewindos-christmas-music-cost
+INPUT_EXCEL: C:\Users\jjf3\Projects\rewindos-christmas-music-cost\data\rewindOS_christmas_sitcom_music.xlsx
+==========================================================================================
+Looking for Excel file at: C:\Users\jjf3\Projects\rewindos-christmas-music-cost\data\rewindOS_christmas_sitcom_music.xlsx
+Sheets found in workbook: ['Christmas Sitcom Music']
+Columns found: ['Show Title', 'Episode', 'Episode Name', 'Songs Used', 'Song Count', 'Classic vs Modern', 'Public Domain vs Licensed', 'Diegetic (Yes/No)']
+Saved: C:\Users\jjf3\Projects\rewindos-christmas-music-cost\output\01_avg_licensed_by_year.png
+Saved: C:\Users\jjf3\Projects\rewindos-christmas-music-cost\output\02_pd_vs_licensed_by_era.png
+Saved: C:\Users\jjf3\Projects\rewindos-christmas-music-cost\output\03_diegetic_share_by_year.png
+SUCCESS: Charts generated.
+
+==========================================================================================
+Run timestamp: 2025-12-22T22:07:44
+Python exe: C:\Users\jjf3\AppData\Local\Programs\Python\Python313\python.exe
+Python version: 3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]
+CWD: C:\Users\jjf3\Projects\rewindos-christmas-music-cost\src
+BASE_DIR: C:\Users\jjf3\Projects\rewindos-christmas-music-cost
+INPUT_EXCEL: C:\Users\jjf3\Projects\rewindos-christmas-music-cost\data\rewindOS_christmas_sitcom_music.xlsx
+==========================================================================================
+
+==========================================================================================
+Run timestamp: 2025-12-22T22:15:01
+Python exe: C:\Users\jjf3\AppData\Local\Programs\Python\Python313\python.exe
+Python version: 3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]
+CWD: C:\Users\jjf3\Projects\rewindos-christmas-music-cost\src
+BASE_DIR: C:\Users\jjf3\Projects\rewindos-christmas-music-cost
+INPUT_EXCEL: C:\Users\jjf3\Projects\rewindos-christmas-music-cost\data\rewindOS_christmas_sitcom_music.xlsx
+==========================================================================================
